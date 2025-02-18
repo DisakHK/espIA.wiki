@@ -1,1 +1,5 @@
-Welcome to the espIA wiki!
+##Autores:
+Dani
+Tom
+Gabriela
+Nicolás
