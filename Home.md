@@ -1,4 +1,4 @@
-## Autores:
+**Autores:**
 Dani
 Tom
 Gabriela
