@@ -1,6 +1,6 @@
 ## 3.1 Interfaces externas
 
-## 2.2 Funciones
+## 3.2 Funciones
 
 ## 3.3 Requisitos de usabilidad
 
