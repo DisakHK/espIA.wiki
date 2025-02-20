@@ -1,5 +1,5 @@
-**Autores:**
-Daniel Zapata 
-Nicolás Ospina
-Tomás Londoño
-Gabriela Martínez
+**Autores**  
+* Daniel Zapata   
+* Nicolás Ospina  
+* Tomás Londoño  
+* Gabriela Martínez  
