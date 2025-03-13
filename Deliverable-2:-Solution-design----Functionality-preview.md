@@ -51,7 +51,7 @@ A video explanation of the project advances, can be found at: [https://goo.su/Lh
 
 ## 5. Project management ##
 
-### Week 8 (March 2025) ### 
+### 5.1. Weekly Meetings ### 
 **What did you do last week?**
 * Implemented the camera with on/off functionality.  
 * Added traditional music controls.  
@@ -69,7 +69,7 @@ A video explanation of the project advances, can be found at: [https://goo.su/Lh
 * Possible compatibility issues with different operating systems.  
 * Gesture recognition has not been implemented or tested yet.  
 
-### Sprint Retrospective ###
+### 5.2. Sprint Retrospective ###
 
 **What should we continue to do?**  
 * Maintain constant communication about progress and blockers.  
@@ -86,7 +86,7 @@ A video explanation of the project advances, can be found at: [https://goo.su/Lh
 * Failing to document technical issues encountered during development.  
 * Relying only on one operating system for testing.  
 
-### Requirements Status ###
+### 5.3. Requirements Status ###
 
 | Requirement | Status | Assigned To |
 |-------------|--------|-------------|
