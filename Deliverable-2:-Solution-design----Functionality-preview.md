@@ -50,3 +50,51 @@ Here you can link your account with our web
 A video explanation of the project advances, can be found at: [https://goo.su/LhiT](https://goo.su/LhiT)
 
 ## 5. Project management ##
+
+### Week 8 (March 2025) ### 
+**What did you do last week?**
+* Implemented the camera with on/off functionality.  
+* Added traditional music controls.  
+* Created a section to add songs.  
+* Designed a registration and login screen.  
+
+**What are you going to do this week?**  
+* Integrate a music service (Spotify, YouTube Music, etc.).  
+* Implement gesture recognition.  
+* Conduct usability tests on the interface.  
+* Fix detected issues in the current implementation.  
+
+**Are there any obstacles in the way?**  
+* The method of integrating with a music service is still undefined.  
+* Possible compatibility issues with different operating systems.  
+* Gesture recognition has not been implemented or tested yet.  
+
+### Sprint Retrospective ###
+
+**What should we continue to do?**  
+* Maintain constant communication about progress and blockers.  
+* Test each functionality before integrating it into the main version.  
+* Document every update in the wiki.  
+
+**What should we start doing (process improvements)?**  
+* Perform integration tests with music services early.  
+* Prioritize the implementation of gesture recognition to avoid delays.  
+* Create a guide for installation and usage on different operating systems.  
+
+**What should we stop doing (process problems and bottlenecks)?**  
+* Leaving the integration of services for the last stage.  
+* Failing to document technical issues encountered during development.  
+* Relying only on one operating system for testing.  
+
+### Requirements Status ###
+
+| Requirement | Status | Assigned To |
+|-------------|--------|-------------|
+| Implement camera | Done | Team |
+| Traditional music controls | Done | Team |
+| Add songs manually | Done | Team |
+| Registration/login screen | Done | Team |
+| Connect to a music service | In Progress | Daniel |
+| Implement gesture recognition | In Progress | Nicolas |
+| Usability testing | In Progress | Gaby |
+| Improve user interface & design | In Progress | Tomas |
