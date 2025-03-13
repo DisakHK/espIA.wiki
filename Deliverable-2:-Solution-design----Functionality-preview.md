@@ -9,6 +9,16 @@
 ### 1.3. Data Model ###
 ![daniel](https://github.com/user-attachments/assets/10d76736-147a-4c54-80ea-bfc01f610da2)
 
+Users: Stores user information, including id_usuario, name, email, and password.
+Songs: Contains details about the available songs, including id_cancion, title, artist, album, genre, duration, and file_path.
+Gestures: Defines the recognized gestures, with id_gesto, name, description, and associated_action (e.g., "next song").
+Movements: Records detected user movements, with id_movimiento, a reference to id_usuario, the id_gesto performed, a timestamp, and an accuracy level (precision_detalle).
+Interactions: Stores user interactions with songs (id_interaccion), linking id_usuario with id_cancion and the action taken (action, such as "like" or "skip").
+ Table Relationships
+Users are linked to Movements and Interactions, tracking their actions.
+Movements connect a User to a Gesture, logging when and how it was detected.
+Interactions register how users interact with Songs.
+
 ## 2. Mockups ##
 Main page: 
 This will be the first place you will be taken to when you click on the page.
