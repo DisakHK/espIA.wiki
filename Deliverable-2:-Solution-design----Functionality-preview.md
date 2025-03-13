@@ -31,5 +31,6 @@ Here you can link your account with our web
 ![image](https://github.com/user-attachments/assets/e1753957-aa7f-4528-9ab7-c404c750e2e5)
 
 ## 4. Video ##
+A video explanation of the project advances, can be found at: [https://goo.su/LhiT](https://goo.su/LhiT)
 
 ## 5. Project management ##
