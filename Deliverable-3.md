@@ -42,8 +42,9 @@ The data model defines the structure of the stored information and how entities 
 ## Logo
 ![ChatGPT Image 24 abr 2025, 02_16_00 p m](https://github.com/user-attachments/assets/9c7b6589-c0b2-48e6-bfef-41497bc0dbc3)
 ## Slogan
+* **Control music with gestures**
 ## Main Interface
-![image](https://github.com/user-attachments/assets/39b9edec-2e60-484d-93dc-dd27083ffaef)
+![image](https://github.com/user-attachments/assets/f545f19a-6756-4fbc-8667-bf7bf4f754a9)
 
 
 
