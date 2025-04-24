@@ -1,7 +1,40 @@
-# 1. Architecture and Data
-## 1.1 Deployment Diagram
-## 1.2 Component Diagram
-## 1.3 Data Model
+## 1. Architecture & Data ##
+
+### 1.1. Deployment Diagram ###
+![Nico](https://github.com/user-attachments/assets/265f82ef-ac73-40c5-aadf-f5e9f56128f0)  
+This diagram illustrates the system's architecture, showing how different components communicate:
+
+* **Web Client:** A browser-based client with a camera interface to capture user gestures.
+* **Server (Django-based):** Processes HTTP requests from the web client.
+* **Database Server:** Stores user data and authentication information using SQL.
+* **External Servers (Spotify API):** Handles music requests and streaming.
+
+### 1.2. Component Diagram ### 
+![gaby](https://github.com/user-attachments/assets/6312dc87-ff86-45f2-a3eb-f901f153938c)  
+This diagram represents the system's components and their interactions for gesture-based music control. The key components include:  
+
+* **User Interface (InterfazUsuario):** Captures gestures from the user.
+* **Gesture Processor (ProcesadorGestos):** Interprets gestures and sends commands.
+* **Backend Server (ServidorBackend):** Processes commands and interacts with the database.
+* **Database (BaseDatos):** Stores data related to users and their preferences.
+* **Music Service (ServicioMusica):** Requests and plays music.
+* **Gesture Recognition Interface (IReconocimientoGestos):** Provides methods for recognizing and executing gestures.
+* **Streaming Interface (IServicioStreaming):** Defines methods for obtaining and playing music.
+
+### 1.3. Data Model ###
+![daniel](https://github.com/user-attachments/assets/10d76736-147a-4c54-80ea-bfc01f610da2)
+
+* **Users:** Stores user information, including id_usuario, name, email, and password.  
+* **Songs:** Contains details about the available songs, including id_cancion, title, artist, album, genre, duration, and file_path.  
+* **Gestures:** Defines the recognized gestures, with id_gesto, name, description, and associated_action (e.g., "next song").  
+* **Movements:** Records detected user movements, with id_movimiento, a reference to id_usuario, the id_gesto performed, a timestamp, and an accuracy level.    
+* **Interactions:** Stores user interactions with songs (id_interaccion), linking id_usuario with id_cancion and the action taken (action, such as "like" or "skip").   
+
+**Table Relationships**  
+* Users are linked to Movements and Interactions, tracking their actions.  
+* Movements connect a User to a Gesture, logging when and how it was detected.  
+* Interactions register how users interact with Songs.  
+
 # 2. Corporate Image
 # 3. Repository 
 # 4. Format for Acceptance and Usability Testing
