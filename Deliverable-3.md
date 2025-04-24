@@ -39,6 +39,15 @@ The data model defines the structure of the stored information and how entities 
 * Interactions register how users interact with Songs.  
 
 # 2. Corporate Image
+## Logo
+![ChatGPT Image 24 abr 2025, 02_16_00 p m](https://github.com/user-attachments/assets/9c7b6589-c0b2-48e6-bfef-41497bc0dbc3)
+## Slogan
+## Main Interface
+![image](https://github.com/user-attachments/assets/39b9edec-2e60-484d-93dc-dd27083ffaef)
+
+
+
+
 # 3. Repository 
 # 4. Format for Acceptance and Usability Testing
 # 5. Porgect management
