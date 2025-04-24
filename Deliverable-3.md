@@ -1,4 +1,4 @@
-## 1. Architecture & Data ##
+# 1. Architecture & Data #
 
 ### 1.1. Deployment Diagram ###
 ![Nico](https://github.com/user-attachments/assets/265f82ef-ac73-40c5-aadf-f5e9f56128f0)  
