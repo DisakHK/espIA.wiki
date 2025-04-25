@@ -50,8 +50,56 @@ The data model defines the structure of the stored information and how entities 
 
 
 # 3. Repository 
-# 4. Format for Acceptance and Usability Testing
-# 5. Porgect management
+
+
+# 4. Format for Acceptance and Usability Testing  
+## Test Case 01
+
+**Test Case ID:** `TC-espIA-001`  
+**Test Scenario:** Navigation and basic interaction test of the music player interface.  
+**Test Steps:**
+1. Open the web-based player interface.  
+2. Turn the camera on using the provided button.  
+3. Use the play, pause, next, and previous buttons to control playback.  
+
+**Test Data:** A playlist with at least three songs loaded in the system.  
+**Expected Result:**  
+The user is able to successfully toggle the camera and control music playback using the interface buttons without errors.  
+
+**Actual Result:**  
+All users were able to perform the actions. Some noted confusion caused by separate play and pause buttons.  
+
+**Pass/Fail:** **Pass**  
+**Comments:**
+- Suggest merging the play and pause buttons into a single toggle button.  
+- Improve the visual design of the interface.  
+- Display more detailed song information (e.g., artist name and current song).
+
+---
+
+## Test Case 02
+
+**Test Case ID:** `TC-espIA-002`  
+**Test Scenario:** Evaluate gesture recognition functionality to control music playback without prior user instruction.  
+**Test Steps:**
+1. Activate the camera.  
+2. Ask the user to try pausing, playing, and skipping songs using hand gestures only (no instructions provided).  
+
+**Test Data:** Gesture recognition model trained to identify at least four distinct gestures (play, pause, next, previous).  
+**Expected Result:**  
+The system correctly identifies the gestures and performs the corresponding playback action.  
+
+**Actual Result:**  
+The model successfully detected gestures in most cases. Users suggested allowing multiple gesture alternatives per command to enhance intuitiveness.  
+
+**Pass/Fail:** **Pass**  
+**Comments:**
+- Consider allowing multiple gesture variations for each function to enhance accessibility.  
+- Provide visual or audio feedback upon successful gesture detection.  
+- While functional, the interface design could benefit from aesthetic improvements.
+
+
+# 5. Progect management
 ## 5.1 Backlog
 ## 5.2 Weekly
 ## 5.3 Retrospective
