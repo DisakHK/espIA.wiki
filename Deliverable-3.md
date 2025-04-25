@@ -119,8 +119,42 @@ The model successfully detected gestures in most cases. Users suggested allowing
 - While functional, the interface design could benefit from aesthetic improvements.
 
 
-# 5. Progect management
+# 5. Proyect management
 ## 5.1 Backlog
 https://github.com/users/DisakHK/projects/2
 ## 5.2 Weekly
+
+**What did you do last week?**
+- Improved the styling and layout of the music player interface.  
+- Added buttons for play, pause, next, and previous song navigation.  
+- Implemented the camera toggle functionality in the front-end.  
+- Conducted standalone tests on the gesture recognition model.  
+
+**What are you going to do this week?**
+- Begin integration of the gesture recognition model into the front-end.  
+- Design visual feedback for gesture-based actions.  
+- Continue evaluating the gesture model’s accuracy.  
+- Enhance responsiveness of the UI components.  
+
+**Are there any obstacles in the way?**  
+- Accuracy of the gesture model in varied environments.  
+- Integration complexity with the front-end.  
+- Potential latency issues between gestures and UI response.  
+- Need for further testing across different devices and browsers.
+
 ## 5.3 Retrospective
+
+**What should we continue to do?**  
+- Coordinate tasks among team members to avoid overlap.  
+- Test components independently before integration.  
+- Keep the repository and wiki updated with each change.  
+
+**What should we start doing (process improvements)?**  
+- Increase testing frequency on different platforms.  
+- Set clearer deadlines for each development phase.  
+- Document the gesture model's limitations and edge cases.  
+
+**What should we stop doing (process problems and bottlenecks)?**  
+- Delaying integration of essential features like gesture control.  
+- Assuming functionality works without complete testing.  
+- Ignoring potential cross-platform compatibility issues. 
