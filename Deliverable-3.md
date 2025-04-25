@@ -50,7 +50,27 @@ The data model defines the structure of the stored information and how entities 
 
 
 # 3. Repository 
+## Overview
 
+This repository hosts the development of **espIA**, a project focused on integrating gesture recognition with music playback functionality. The goal is to allow users to control music (play, pause, next, previous) through intuitive hand gestures, ultimately integrating with popular platforms like Spotify.
+
+## Current Status
+
+As of now, the repository contains an **enhanced version of the front-end interface**. This version includes:
+
+- A basic music player interface
+- Camera toggle functionality
+- Buttons for play, pause, next, and previous song navigation
+- Preliminary styling and layout improvements based on early usability feedback
+
+The **gesture recognition model** is still under development and has **not yet been integrated into the front-end**. Initial standalone testing of the model has been conducted and results are being evaluated for accuracy and user-friendliness.
+
+## Next Steps
+
+- Complete the integration of the gesture detection model with the front-end interface.
+- Refactor the player controls to respond to recognized gestures.
+- Continue improving UI/UX based on user feedback.
+- Prepare for testing with real music APIs such as Spotify once gesture control is stable.
 
 # 4. Format for Acceptance and Usability Testing  
 ## Test Case 01
