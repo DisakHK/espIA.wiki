@@ -121,5 +121,6 @@ The model successfully detected gestures in most cases. Users suggested allowing
 
 # 5. Progect management
 ## 5.1 Backlog
+https://github.com/users/DisakHK/projects/2
 ## 5.2 Weekly
 ## 5.3 Retrospective
